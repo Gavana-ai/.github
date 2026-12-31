@@ -1,21 +1,23 @@
 # Gavana
 
-Find a video style you like, see how the editor built it, and bring it to your own footage.
+Turn a video you like into a brief for your next take. Edit it with Claude Code or Codex, then review the result on your timeline.
 
-**[Explore the video library](https://gavana.ai/)** · [Watch the editing workflow](https://gavana.ai/mcp#how-title) · [Help center](https://help.gavana.ai/)
+[![The same play key in five different video treatments](https://raw.githubusercontent.com/Gavana-ai/gavana-skill/main/examples/styles.gif)](https://github.com/Gavana-ai/gavana-skill#one-shot-five-treatments)
 
-## [Gavana Video MCP](https://github.com/Gavana-ai/gavana-video)
+## [Gavana Skill](https://github.com/Gavana-ai/gavana-skill)
 
-Edit spoken footage with your AI agent. Ask for a first cut, review frames, adjust captions and timing, then render an MP4 on your computer.
+Study a local reference for free. See the frames, find likely cuts and give your agent a recipe it can adapt to the next episode. The analyzer works without an account or the desktop app.
 
-> Turn this interview into a 30-second reel. Open with the surprising answer, cut the retakes and show me the first three caption changes.
+```sh
+npx skills add Gavana-ai/gavana-skill
+```
 
-[Set up your agent](https://github.com/Gavana-ai/gavana-video#install-015) · [See example edits](https://github.com/Gavana-ai/gavana-video#see-three-styles-in-action)
+[Try the sample](https://github.com/Gavana-ai/gavana-skill#try-it-without-an-agent) · [Read a finished brief](https://github.com/Gavana-ai/gavana-skill/blob/main/examples/paper.md)
 
-Local editing is available to existing Video MCP license holders. Anyone can explore the library and [learn how to write an editing brief](https://help.gavana.ai/briefs/).
+## [Gavana Editor MCP](https://github.com/Gavana-ai/gavana-video)
 
-## [Gavana Canvas](https://github.com/Gavana-ai/gavana-plugin)
+Open your footage in Gavana for Mac. Connect Claude Code or Codex to make changes on an editable timeline.
 
-Working with product references, images or campaign concepts? Use the hosted Canvas plugin for ChatGPT and Codex to organize references and generate assets in a shared visual workspace.
+> Tighten the selected answer, keep the pause before the punchline and show me where the captions land. Stop before export.
 
-[Open Canvas](https://app.gavana.ai/) · [Get support](https://gavana.ai/contact)
+[Connect your agent](https://gavana.ai/mcp) · [Explore video styles](https://gavana.ai/) · [Get help](https://help.gavana.ai/)
